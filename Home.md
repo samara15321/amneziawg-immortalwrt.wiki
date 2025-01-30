@@ -1,7 +1,7 @@
 * Для установки amneziawg на врт **23.05-24.10** сначала нужно выполнить **opkg update** 
 * (в мен. пакетов нажать "обновить")
 
-* пакет Luci ставиться последним. _kmod-amneziawg_ **>** _amneziawg-tools_ **>** _luci-app_
+* пакет Luci ставиться последним. _kmod-amneziawg_ **->** _amneziawg-tools_ **->** _luci-app_
 
 * После нужно перезапустить роутер или службу network
 
