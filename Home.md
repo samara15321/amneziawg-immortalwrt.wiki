@@ -39,3 +39,7 @@ apk --allow-untrusted add /tmp/kmod-amneziawg_.apk
 apk --allow-untrusted add /tmp/luci-app-amneziawg_.apk
 ```
 * после /tmp/ ввести правильное название файла !
+
+--------------------------------------
+* через wget с гитхаба качает кривовато из-за перенаправлений. можно через пакет curl
+* **curl -L --remote-name** гитхаб-ссылка
