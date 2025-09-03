@@ -43,3 +43,19 @@ apk --allow-untrusted add /tmp/luci-app-amneziawg_.apk
 --------------------------------------
 * через wget с гитхаба качает кривовато из-за перенаправлений. можно через пакет curl
 * **curl -L --remote-name** гитхаб-ссылка
+
+-----------------------------------------------
+
+
+* All parameters must be the same between Client and Server, except for Jc, Jmin, and Jmax - these may vary.
+
+* Jc — 1 ≤ Jc ≤ 128; recommended range is from 4 to 12 inclusive
+* Jmin — Jmax > Jmin < 1280*; recommended value is 8
+* Jmax — Jmin < Jmax ≤ 1280*; recommended value is 80
+* S1 — S1 ≤ 1132* (1280* - 148 = 1132); S1 + 56 ≠ S2; recommended range is from 15 to 150 inclusive
+* S2 — S2 ≤ 1188* (1280* - 92 = 1188); recommended range is from 15 to 150 inclusive
+* H1/H2/H3/H4 — must be unique among each other; recommended range is from 5 to 2147483647 inclusive
+
+* Assuming a basic internet connection with an MTU value of 1280.
+
+* To connect to "Proton" server use the values: 7-22-80-0-0-1-2-3-4  (WARP= 120-23-911-0-0-1-2-3-4)
